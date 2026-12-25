@@ -4,7 +4,7 @@ All notable changes to NFC Laboratory are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [3.5.1] - 2026-12-25
 
 ### Added
 
@@ -127,6 +127,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Build errors with newer compilers (`QFile` initialization and missing includes).
 
+[3.5.1]: https://github.com/josevcm/nfc-laboratory/compare/3.5.0...3.5.1
 [3.5.0]: https://github.com/josevcm/nfc-laboratory/compare/3.4.2...3.5.0
 [3.4.2]: https://github.com/josevcm/nfc-laboratory/compare/3.4.1...3.4.2
 [3.4.1]: https://github.com/josevcm/nfc-laboratory/compare/3.4.0...3.4.1
